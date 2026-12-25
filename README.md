@@ -2,7 +2,34 @@
 
 **FinOps-Bharat** is an open-source cloud financial management and cost optimization platform tailored for enterprises and cloud architectures. It allows organizations to gain real-time visibility into their AWS infrastructure, optimize spending, and implement cloud governance frameworks efficiently. 
 
-<img width="1470" height="838" alt="Screenshot 2026-10-15 at 3 26 28 pm" src="https://github.com/user-attachments/assets/0b91b51b-c2e3-4b4d-ae2e-d5fd5af701f6" />
+![FinOps-Bharat Overview Dashboard](docs/screenshots/01-overview.png)
+
+## UI Screenshots
+
+### 1. Overview
+Executive dashboard showing AWS account identity, monthly spend, live resource counts, potential monthly waste, 7-day EC2 usage vs. cost, S3 storage, projected monthly cost, EC2 network traffic, GreenOps carbon impact, 6-month spend trajectory, month-over-month movers, and spend by AWS service.
+
+![Overview](docs/screenshots/01-overview.png)
+
+### 2. Resource Inventory
+Read-only multi-service AWS inventory with category and active vs. idle breakdown charts, region/service/type filters, search, waste candidate flags, and 1-click CSV export.
+
+![Resource inventory](docs/screenshots/02-resource-inventory.png)
+
+### 3. Containers & ECR
+Live EKS cluster utilization with Container Insights CPU/memory metrics, node group details, and Amazon ECR image audit (stale, untagged, and duplicate digest groups with review-only cleanup planning).
+
+![Containers & ECR](docs/screenshots/03-containers-ecr.png)
+
+### 4. DevOps & Governance
+Tag compliance audit (`Owner`, `Environment`, `CostCenter`), 8 PM / 8 AM IST auto-parking schedule proposals, cost anomaly alerts, and Slack/Microsoft Teams webhook testing.
+
+![DevOps & governance](docs/screenshots/04-devops-governance.png)
+
+### 5. FinOps Learning Guide
+Hands-on curriculum built around actual Cost Explorer and inventory context with interactive progress tracking and guided exercises.
+
+![FinOps learning guide](docs/screenshots/05-learning-guide.png)
 
 Why this matters
 India's digital public services and growing startup ecosystem depend on reliable cloud infrastructure. Unused disks, idle addresses, forgotten snapshots, and oversized environments can consume public and private budgets while also using energy. Those costs can limit money available for service delivery, innovation, connectivity, and digital skills.
